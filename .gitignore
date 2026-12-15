@@ -1,0 +1,15 @@
+# Raw source data – keep local unless you have explicit permission to publish
+/data/raw/*.csv
+/data/raw/*.xlsx
+/data/raw/*.xls
+
+# Power BI temporary / backup files
+*.pbit
+*.pbix.autosave
+*.tmp
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
